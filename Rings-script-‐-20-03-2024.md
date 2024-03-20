@@ -9,3 +9,5 @@ I identified several errors in the code that were producing inaccurate results. 
 2. Parallelization Enhancement:
 > * Refactored the code to maintain the order of matrix rows during parallelization.
 > * Adjusted the division of gene groups to ensure that the original order of rows in the matrix is preserved.
+
+After correcting the code, a total of `2704` genes were removed due to their expression in less than 5 rings.
