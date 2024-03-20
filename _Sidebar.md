@@ -2,7 +2,7 @@
 
 ![gandalf](https://github.com/napolitanodst/RGdist/assets/125889235/a2edfe8e-20f5-4826-af38-752b47028ae9)
 
-* _[Project Description](https://github.com/napolitanodst/RGdist/wiki)_
+* [Project Description](https://github.com/napolitanodst/RGdist/wiki)
 
 # Log
 ## March 2024
