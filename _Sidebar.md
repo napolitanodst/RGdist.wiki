@@ -2,7 +2,7 @@
 
 ![gandalf](https://github.com/napolitanodst/RGdist/assets/125889235/a2edfe8e-20f5-4826-af38-752b47028ae9)
 
-* _The Array of the Rings_
+* _[The Array of the Rings](https://github.com/napolitanodst/RGdist/wiki)_
 
 # Log
 ## March 2024
