@@ -6,6 +6,6 @@
 * [Exploring Ring Widths](https://github.com/napolitanodst/RGdist/wiki/Exploring-Ring-Widths)
 
 # Log
-## March 2024
-* [Rings script - update I](https://github.com/napolitanodst/RGdist/wiki/Rings-script-%E2%80%90-19-03-2024)
-* [Rings script - update II](https://github.com/napolitanodst/RGdist/wiki/Rings-script-%E2%80%90-20-03-2024)
+> ## March 2024
+> * [Rings script - update I](https://github.com/napolitanodst/RGdist/wiki/Rings-script-%E2%80%90-19-03-2024)
+> * [Rings script - update II](https://github.com/napolitanodst/RGdist/wiki/Rings-script-%E2%80%90-20-03-2024)
